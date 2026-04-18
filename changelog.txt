@@ -1,0 +1,18 @@
+Version: 1.0.5-Beta - 17 of April 2026
+
+* Story Director better pose tuning - still problems with anal poses from the side and anal just being not reliable in anything but missionary, doggystyle closeups, and reverse cowgirl frontal shots.
+
+* Action Director now alos has better tuning and now uses a wider variety of action loras
+
+* Multi-delete ability has been added to the Story Vault and Action Vault
+
+* Better voice match tuning
+
+* Added an additional voice track to maintain the original AI generated voices before voice processing
+
+* Fixed smart_upres bug on Blackwell GPUs
+
+* Improved film grain look on full upres
+
+* Upres race condition fixed
+
